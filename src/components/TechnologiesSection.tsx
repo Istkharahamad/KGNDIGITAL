@@ -4,7 +4,7 @@ export const TechnologiesSection = () => {
   const categories = [
     {
       name: "Languages",
-      skills: ["HTML", "CSS", "JavaScript"]
+      skills: ["HTML", "CSS", "JavaScript", "TypeScript"]
     },
     {
       name: "Technologies/Frameworks",
