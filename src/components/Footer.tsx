@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, Linkedin, Github } from 'lucide-react';
+import { Mail, Phone, Linkedin, Github,Instagram } from 'lucide-react';
 
 export const Footer = () => {
   return (
@@ -35,6 +35,9 @@ export const Footer = () => {
             </a>
             <a href="https://github.com/istkharahamad1502" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 hover:bg-white/5 transition-colors">
               <Github className="w-4 h-4" />
+            </a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 hover:bg-white/5 transition-colors">
+              <Instagram className="w-4 h-4" />
             </a>
           </div>
         </div>
